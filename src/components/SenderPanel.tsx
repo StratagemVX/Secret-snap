@@ -95,7 +95,7 @@ const SenderPanel: React.FC<SenderPanelProps> = ({ onSendMessage, onNext }) => {
 
   const handleMouseMove = useCallback((e: MouseEvent) => {
     if (isDragging && timerRef.current) {
-      handleTimerInteraction(e as any);
+      handleTimerInteraction(e as unknown as React.MouseEvent);
     }
   }, [isDragging, handleTimerInteraction]);
 
