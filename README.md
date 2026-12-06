@@ -149,7 +149,7 @@ npm run preview
 
 ## 21. Testing & Measured Performance Results
 
-`npm ci` pass; `npm run build` pass (`7.75s`); `npm run lint` fail (pre-existing `4` errors); Playwright `1440px` & `390px` pass (`0` overflow).
+`npm ci` pass; `npm run lint` pass (`0` errors, `8` warnings); `npm run build` pass (`9.15s`); Playwright `1440px` & `390px` pass (`0` overflow).
 
 ## 22. Baseline Comparison
 
@@ -171,7 +171,7 @@ Can be hosted directly on any static CDN (GitHub Pages, Vercel, Netlify) from th
 
 ## 26. Limitations, Residual Risks & Troubleshooting
 
-Pre-existing ESLint errors.
+None (`0` lint errors, `8` warnings).
 
 ## 27. Contributing, License & Attribution
 
